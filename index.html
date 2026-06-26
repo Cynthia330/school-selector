@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026北京高考志愿参考看板</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div id="app" class="app">
+    <!-- 顶部导航 -->
+    <nav class="navbar">
+      <div class="navbar-brand">🎓 2026北京高考志愿参考</div>
+      <div class="navbar-search">
+        <input type="text" id="topSearch" placeholder="搜学校..." class="search-input">
+      </div>
+      <div class="navbar-menu">
+        <a href="#" onclick="app.goHome()" class="nav-link">首页</a>
+      </div>
+    </nav>
+
+    <!-- 主容器 -->
+    <div class="container">
+      <!-- 首页 -->
+      <div id="homePage" class="page active">
+        <div class="home-hero">
+          <h1>2026年本科志愿参考工具</h1>
+          <p>基于2017-2025年北京高考招生数据，为考生提供智能填报建议</p>
+        </div>
+
+        <div class="features-grid two-col">
+          <div class="feature-card" onclick="app.goTo('school-search')">
+            <div class="feature-icon">🔍</div>
+            <div class="feature-title">搜学校</div>
+            <div class="feature-desc">查看学校信息、历年分数线、招生计划</div>
+          </div>
+
+          <div class="feature-card" onclick="app.goTo('rank-recommend')">
+            <div class="feature-icon">📊</div>
+            <div class="feature-title">按位次找学校</div>
+            <div class="feature-desc">输入位次，获得冲稳保分层推荐</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 学校搜索详情页 -->
+      <div id="schoolPage" class="page">
+        <div class="page-header">
+          <button class="back-btn" onclick="app.goHome()">← 返回首页</button>
+          <h2>搜索学校</h2>
+        </div>
+
+        <div class="school-search-panel">
+          <div class="input-group">
+            <input type="text" id="schoolSearchInput" placeholder="输入学校名称..." oninput="app.handleSchoolPageSearch(event)">
+          </div>
+          <div id="schoolPageResults" class="school-page-results"></div>
+        </div>
+
+        <div id="schoolDetail" class="school-detail">
+          <!-- 由JS填充 -->
+        </div>
+      </div>
+
+      <!-- 按位次推荐 -->
+      <div id="rankRecommendPage" class="page">
+        <div class="page-header">
+          <button class="back-btn" onclick="app.goHome()">← 返回首页</button>
+          <h2>按位次推荐院校和专业</h2>
+        </div>
+
+        <div class="rank-recommend-panel">
+          <div class="input-group">
+            <label>选科：</label>
+            <select id="rankSubject">
+              <option value="">全部</option>
+              <option value="不限">不限</option>
+              <option value="物理">物理(含物理必选)</option>
+              <option value="物+化">物理+化学</option>
+              <option value="历史">历史</option>
+              <option value="化/生">化学/生物</option>
+              <option value="政治">政治</option>
+            </select>
+            <input type="number" id="rankInput" placeholder="输入您的位次" min="1">
+            <button onclick="app.recommendByRank()" class="btn-primary">开始推荐</button>
+          </div>
+          <div class="filters">
+            <label>省份：</label>
+            <select id="rankProvince">
+              <option value="">全部省份</option>
+            </select>
+            <label>层次：</label>
+            <select id="rankLevel">
+              <option value="">不限</option>
+              <option value="985">985</option>
+              <option value="211">211</option>
+              <option value="双一流">双一流</option>
+            </select>
+            <label class="checkbox-label"><input type="checkbox" id="rankOnly2026" checked> 只看有2026计划</label>
+          </div>
+          <div class="rank-tip">推荐逻辑：先用历史位次找附近专业，再按院校聚合为"冲/稳/保"。结果只作数据参考。</div>
+        </div>
+
+        <div id="recommendResult" class="recommend-result">
+          <!-- 由JS填充 -->
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 学校搜索下拉 -->
+    <div id="schoolSearchDropdown" class="school-search-dropdown" style="display:none;">
+      <div id="searchResults" class="search-results">
+        <!-- 由JS填充 -->
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data-loader.js?v=20260626c"></script>
+  <script src="js/charts.js?v=20260626c"></script>
+  <script src="js/app.js?v=20260626c"></script>
+</body>
+</html>

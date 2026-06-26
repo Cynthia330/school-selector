@@ -1,0 +1,4934 @@
+{
+  "2017": [],
+  "2022": [],
+  "2023": [
+    {
+      "score": 696,
+      "cumulative": 104
+    },
+    {
+      "score": 695,
+      "cumulative": 11
+    },
+    {
+      "score": 694,
+      "cumulative": 12
+    },
+    {
+      "score": 693,
+      "cumulative": 17
+    },
+    {
+      "score": 692,
+      "cumulative": 24
+    },
+    {
+      "score": 691,
+      "cumulative": 24
+    },
+    {
+      "score": 690,
+      "cumulative": 29
+    },
+    {
+      "score": 689,
+      "cumulative": 30
+    },
+    {
+      "score": 688,
+      "cumulative": 33
+    },
+    {
+      "score": 687,
+      "cumulative": 29
+    },
+    {
+      "score": 686,
+      "cumulative": 23
+    },
+    {
+      "score": 685,
+      "cumulative": 32
+    },
+    {
+      "score": 684,
+      "cumulative": 34
+    },
+    {
+      "score": 683,
+      "cumulative": 40
+    },
+    {
+      "score": 682,
+      "cumulative": 40
+    },
+    {
+      "score": 681,
+      "cumulative": 32
+    },
+    {
+      "score": 680,
+      "cumulative": 40
+    },
+    {
+      "score": 679,
+      "cumulative": 52
+    },
+    {
+      "score": 678,
+      "cumulative": 44
+    },
+    {
+      "score": 677,
+      "cumulative": 44
+    },
+    {
+      "score": 676,
+      "cumulative": 37
+    },
+    {
+      "score": 675,
+      "cumulative": 60
+    },
+    {
+      "score": 674,
+      "cumulative": 47
+    },
+    {
+      "score": 673,
+      "cumulative": 56
+    },
+    {
+      "score": 672,
+      "cumulative": 46
+    },
+    {
+      "score": 671,
+      "cumulative": 69
+    },
+    {
+      "score": 670,
+      "cumulative": 57
+    },
+    {
+      "score": 669,
+      "cumulative": 61
+    },
+    {
+      "score": 668,
+      "cumulative": 65
+    },
+    {
+      "score": 667,
+      "cumulative": 72
+    },
+    {
+      "score": 666,
+      "cumulative": 73
+    },
+    {
+      "score": 665,
+      "cumulative": 82
+    },
+    {
+      "score": 664,
+      "cumulative": 66
+    },
+    {
+      "score": 663,
+      "cumulative": 96
+    },
+    {
+      "score": 662,
+      "cumulative": 81
+    },
+    {
+      "score": 661,
+      "cumulative": 82
+    },
+    {
+      "score": 660,
+      "cumulative": 92
+    },
+    {
+      "score": 659,
+      "cumulative": 65
+    },
+    {
+      "score": 658,
+      "cumulative": 78
+    },
+    {
+      "score": 657,
+      "cumulative": 104
+    },
+    {
+      "score": 656,
+      "cumulative": 97
+    },
+    {
+      "score": 655,
+      "cumulative": 89
+    },
+    {
+      "score": 654,
+      "cumulative": 100
+    },
+    {
+      "score": 653,
+      "cumulative": 88
+    },
+    {
+      "score": 652,
+      "cumulative": 87
+    },
+    {
+      "score": 651,
+      "cumulative": 104
+    },
+    {
+      "score": 650,
+      "cumulative": 106
+    },
+    {
+      "score": 649,
+      "cumulative": 120
+    },
+    {
+      "score": 648,
+      "cumulative": 116
+    },
+    {
+      "score": 647,
+      "cumulative": 106
+    },
+    {
+      "score": 646,
+      "cumulative": 128
+    },
+    {
+      "score": 645,
+      "cumulative": 123
+    },
+    {
+      "score": 644,
+      "cumulative": 108
+    },
+    {
+      "score": 643,
+      "cumulative": 108
+    },
+    {
+      "score": 642,
+      "cumulative": 134
+    },
+    {
+      "score": 641,
+      "cumulative": 119
+    },
+    {
+      "score": 640,
+      "cumulative": 109
+    },
+    {
+      "score": 639,
+      "cumulative": 145
+    },
+    {
+      "score": 638,
+      "cumulative": 122
+    },
+    {
+      "score": 637,
+      "cumulative": 133
+    },
+    {
+      "score": 636,
+      "cumulative": 133
+    },
+    {
+      "score": 635,
+      "cumulative": 146
+    },
+    {
+      "score": 634,
+      "cumulative": 125
+    },
+    {
+      "score": 633,
+      "cumulative": 152
+    },
+    {
+      "score": 632,
+      "cumulative": 148
+    },
+    {
+      "score": 631,
+      "cumulative": 132
+    },
+    {
+      "score": 630,
+      "cumulative": 147
+    },
+    {
+      "score": 629,
+      "cumulative": 149
+    },
+    {
+      "score": 628,
+      "cumulative": 139
+    },
+    {
+      "score": 627,
+      "cumulative": 159
+    },
+    {
+      "score": 626,
+      "cumulative": 140
+    },
+    {
+      "score": 625,
+      "cumulative": 150
+    },
+    {
+      "score": 624,
+      "cumulative": 157
+    },
+    {
+      "score": 623,
+      "cumulative": 173
+    },
+    {
+      "score": 622,
+      "cumulative": 153
+    },
+    {
+      "score": 621,
+      "cumulative": 163
+    },
+    {
+      "score": 620,
+      "cumulative": 170
+    },
+    {
+      "score": 619,
+      "cumulative": 176
+    },
+    {
+      "score": 618,
+      "cumulative": 165
+    },
+    {
+      "score": 617,
+      "cumulative": 159
+    },
+    {
+      "score": 616,
+      "cumulative": 181
+    },
+    {
+      "score": 615,
+      "cumulative": 158
+    },
+    {
+      "score": 614,
+      "cumulative": 162
+    },
+    {
+      "score": 613,
+      "cumulative": 137
+    },
+    {
+      "score": 612,
+      "cumulative": 148
+    },
+    {
+      "score": 611,
+      "cumulative": 182
+    },
+    {
+      "score": 610,
+      "cumulative": 193
+    },
+    {
+      "score": 609,
+      "cumulative": 170
+    },
+    {
+      "score": 608,
+      "cumulative": 168
+    },
+    {
+      "score": 607,
+      "cumulative": 172
+    },
+    {
+      "score": 606,
+      "cumulative": 165
+    },
+    {
+      "score": 605,
+      "cumulative": 170
+    },
+    {
+      "score": 604,
+      "cumulative": 207
+    },
+    {
+      "score": 603,
+      "cumulative": 191
+    },
+    {
+      "score": 602,
+      "cumulative": 234
+    },
+    {
+      "score": 601,
+      "cumulative": 169
+    },
+    {
+      "score": 600,
+      "cumulative": 180
+    },
+    {
+      "score": 599,
+      "cumulative": 160
+    },
+    {
+      "score": 598,
+      "cumulative": 191
+    },
+    {
+      "score": 597,
+      "cumulative": 160
+    },
+    {
+      "score": 596,
+      "cumulative": 212
+    },
+    {
+      "score": 595,
+      "cumulative": 204
+    },
+    {
+      "score": 594,
+      "cumulative": 201
+    },
+    {
+      "score": 593,
+      "cumulative": 182
+    },
+    {
+      "score": 592,
+      "cumulative": 200
+    },
+    {
+      "score": 591,
+      "cumulative": 189
+    },
+    {
+      "score": 590,
+      "cumulative": 200
+    },
+    {
+      "score": 589,
+      "cumulative": 193
+    },
+    {
+      "score": 588,
+      "cumulative": 178
+    },
+    {
+      "score": 587,
+      "cumulative": 174
+    },
+    {
+      "score": 586,
+      "cumulative": 215
+    },
+    {
+      "score": 585,
+      "cumulative": 198
+    },
+    {
+      "score": 584,
+      "cumulative": 192
+    },
+    {
+      "score": 583,
+      "cumulative": 214
+    },
+    {
+      "score": 582,
+      "cumulative": 187
+    },
+    {
+      "score": 581,
+      "cumulative": 198
+    },
+    {
+      "score": 580,
+      "cumulative": 190
+    },
+    {
+      "score": 579,
+      "cumulative": 189
+    },
+    {
+      "score": 578,
+      "cumulative": 173
+    },
+    {
+      "score": 577,
+      "cumulative": 221
+    },
+    {
+      "score": 576,
+      "cumulative": 191
+    },
+    {
+      "score": 575,
+      "cumulative": 209
+    },
+    {
+      "score": 574,
+      "cumulative": 220
+    },
+    {
+      "score": 573,
+      "cumulative": 205
+    },
+    {
+      "score": 572,
+      "cumulative": 181
+    },
+    {
+      "score": 571,
+      "cumulative": 208
+    },
+    {
+      "score": 570,
+      "cumulative": 212
+    },
+    {
+      "score": 569,
+      "cumulative": 222
+    },
+    {
+      "score": 568,
+      "cumulative": 183
+    },
+    {
+      "score": 567,
+      "cumulative": 216
+    },
+    {
+      "score": 566,
+      "cumulative": 214
+    },
+    {
+      "score": 565,
+      "cumulative": 194
+    },
+    {
+      "score": 564,
+      "cumulative": 193
+    },
+    {
+      "score": 563,
+      "cumulative": 200
+    },
+    {
+      "score": 562,
+      "cumulative": 202
+    },
+    {
+      "score": 561,
+      "cumulative": 207
+    },
+    {
+      "score": 560,
+      "cumulative": 209
+    },
+    {
+      "score": 559,
+      "cumulative": 225
+    },
+    {
+      "score": 558,
+      "cumulative": 213
+    },
+    {
+      "score": 557,
+      "cumulative": 209
+    },
+    {
+      "score": 556,
+      "cumulative": 210
+    },
+    {
+      "score": 555,
+      "cumulative": 228
+    },
+    {
+      "score": 554,
+      "cumulative": 210
+    },
+    {
+      "score": 553,
+      "cumulative": 220
+    },
+    {
+      "score": 552,
+      "cumulative": 244
+    },
+    {
+      "score": 551,
+      "cumulative": 198
+    },
+    {
+      "score": 550,
+      "cumulative": 195
+    },
+    {
+      "score": 549,
+      "cumulative": 210
+    },
+    {
+      "score": 548,
+      "cumulative": 193
+    },
+    {
+      "score": 547,
+      "cumulative": 230
+    },
+    {
+      "score": 546,
+      "cumulative": 219
+    },
+    {
+      "score": 545,
+      "cumulative": 228
+    },
+    {
+      "score": 544,
+      "cumulative": 193
+    },
+    {
+      "score": 543,
+      "cumulative": 250
+    },
+    {
+      "score": 542,
+      "cumulative": 238
+    },
+    {
+      "score": 541,
+      "cumulative": 195
+    },
+    {
+      "score": 540,
+      "cumulative": 217
+    },
+    {
+      "score": 539,
+      "cumulative": 244
+    },
+    {
+      "score": 538,
+      "cumulative": 204
+    },
+    {
+      "score": 537,
+      "cumulative": 234
+    },
+    {
+      "score": 536,
+      "cumulative": 226
+    },
+    {
+      "score": 535,
+      "cumulative": 258
+    },
+    {
+      "score": 534,
+      "cumulative": 228
+    },
+    {
+      "score": 533,
+      "cumulative": 228
+    },
+    {
+      "score": 532,
+      "cumulative": 223
+    },
+    {
+      "score": 531,
+      "cumulative": 224
+    },
+    {
+      "score": 530,
+      "cumulative": 223
+    },
+    {
+      "score": 529,
+      "cumulative": 232
+    },
+    {
+      "score": 528,
+      "cumulative": 229
+    },
+    {
+      "score": 527,
+      "cumulative": 238
+    },
+    {
+      "score": 526,
+      "cumulative": 225
+    },
+    {
+      "score": 525,
+      "cumulative": 227
+    },
+    {
+      "score": 524,
+      "cumulative": 246
+    },
+    {
+      "score": 523,
+      "cumulative": 217
+    },
+    {
+      "score": 522,
+      "cumulative": 258
+    },
+    {
+      "score": 521,
+      "cumulative": 215
+    },
+    {
+      "score": 520,
+      "cumulative": 237
+    },
+    {
+      "score": 519,
+      "cumulative": 226
+    },
+    {
+      "score": 518,
+      "cumulative": 247
+    },
+    {
+      "score": 517,
+      "cumulative": 228
+    },
+    {
+      "score": 516,
+      "cumulative": 258
+    },
+    {
+      "score": 515,
+      "cumulative": 214
+    },
+    {
+      "score": 514,
+      "cumulative": 213
+    },
+    {
+      "score": 513,
+      "cumulative": 227
+    },
+    {
+      "score": 512,
+      "cumulative": 209
+    },
+    {
+      "score": 511,
+      "cumulative": 231
+    },
+    {
+      "score": 510,
+      "cumulative": 248
+    },
+    {
+      "score": 509,
+      "cumulative": 216
+    },
+    {
+      "score": 508,
+      "cumulative": 253
+    },
+    {
+      "score": 507,
+      "cumulative": 259
+    },
+    {
+      "score": 506,
+      "cumulative": 256
+    },
+    {
+      "score": 505,
+      "cumulative": 224
+    },
+    {
+      "score": 504,
+      "cumulative": 218
+    },
+    {
+      "score": 503,
+      "cumulative": 257
+    },
+    {
+      "score": 502,
+      "cumulative": 218
+    },
+    {
+      "score": 501,
+      "cumulative": 223
+    },
+    {
+      "score": 500,
+      "cumulative": 230
+    },
+    {
+      "score": 499,
+      "cumulative": 207
+    },
+    {
+      "score": 498,
+      "cumulative": 226
+    },
+    {
+      "score": 497,
+      "cumulative": 243
+    },
+    {
+      "score": 496,
+      "cumulative": 246
+    },
+    {
+      "score": 495,
+      "cumulative": 200
+    },
+    {
+      "score": 494,
+      "cumulative": 241
+    },
+    {
+      "score": 493,
+      "cumulative": 225
+    },
+    {
+      "score": 492,
+      "cumulative": 227
+    },
+    {
+      "score": 491,
+      "cumulative": 242
+    },
+    {
+      "score": 490,
+      "cumulative": 215
+    },
+    {
+      "score": 489,
+      "cumulative": 200
+    },
+    {
+      "score": 488,
+      "cumulative": 235
+    },
+    {
+      "score": 487,
+      "cumulative": 211
+    },
+    {
+      "score": 486,
+      "cumulative": 216
+    },
+    {
+      "score": 485,
+      "cumulative": 216
+    },
+    {
+      "score": 484,
+      "cumulative": 238
+    },
+    {
+      "score": 483,
+      "cumulative": 202
+    },
+    {
+      "score": 482,
+      "cumulative": 222
+    },
+    {
+      "score": 481,
+      "cumulative": 180
+    },
+    {
+      "score": 480,
+      "cumulative": 204
+    },
+    {
+      "score": 479,
+      "cumulative": 214
+    },
+    {
+      "score": 478,
+      "cumulative": 226
+    },
+    {
+      "score": 477,
+      "cumulative": 222
+    },
+    {
+      "score": 476,
+      "cumulative": 220
+    },
+    {
+      "score": 475,
+      "cumulative": 182
+    },
+    {
+      "score": 474,
+      "cumulative": 204
+    },
+    {
+      "score": 473,
+      "cumulative": 225
+    },
+    {
+      "score": 472,
+      "cumulative": 192
+    },
+    {
+      "score": 471,
+      "cumulative": 210
+    },
+    {
+      "score": 470,
+      "cumulative": 189
+    },
+    {
+      "score": 469,
+      "cumulative": 179
+    },
+    {
+      "score": 468,
+      "cumulative": 205
+    },
+    {
+      "score": 467,
+      "cumulative": 181
+    },
+    {
+      "score": 466,
+      "cumulative": 199
+    },
+    {
+      "score": 465,
+      "cumulative": 183
+    },
+    {
+      "score": 464,
+      "cumulative": 177
+    },
+    {
+      "score": 463,
+      "cumulative": 195
+    },
+    {
+      "score": 462,
+      "cumulative": 200
+    },
+    {
+      "score": 461,
+      "cumulative": 203
+    },
+    {
+      "score": 460,
+      "cumulative": 173
+    },
+    {
+      "score": 459,
+      "cumulative": 190
+    },
+    {
+      "score": 458,
+      "cumulative": 181
+    },
+    {
+      "score": 457,
+      "cumulative": 185
+    },
+    {
+      "score": 456,
+      "cumulative": 166
+    },
+    {
+      "score": 455,
+      "cumulative": 171
+    },
+    {
+      "score": 454,
+      "cumulative": 172
+    },
+    {
+      "score": 453,
+      "cumulative": 179
+    },
+    {
+      "score": 452,
+      "cumulative": 174
+    },
+    {
+      "score": 451,
+      "cumulative": 189
+    },
+    {
+      "score": 450,
+      "cumulative": 168
+    },
+    {
+      "score": 449,
+      "cumulative": 208
+    },
+    {
+      "score": 448,
+      "cumulative": 158
+    },
+    {
+      "score": 447,
+      "cumulative": 178
+    },
+    {
+      "score": 446,
+      "cumulative": 159
+    },
+    {
+      "score": 445,
+      "cumulative": 194
+    },
+    {
+      "score": 444,
+      "cumulative": 153
+    },
+    {
+      "score": 443,
+      "cumulative": 195
+    },
+    {
+      "score": 442,
+      "cumulative": 162
+    },
+    {
+      "score": 441,
+      "cumulative": 140
+    },
+    {
+      "score": 440,
+      "cumulative": 163
+    },
+    {
+      "score": 439,
+      "cumulative": 186
+    },
+    {
+      "score": 438,
+      "cumulative": 153
+    },
+    {
+      "score": 437,
+      "cumulative": 162
+    },
+    {
+      "score": 436,
+      "cumulative": 158
+    },
+    {
+      "score": 435,
+      "cumulative": 136
+    },
+    {
+      "score": 434,
+      "cumulative": 172
+    },
+    {
+      "score": 433,
+      "cumulative": 164
+    },
+    {
+      "score": 432,
+      "cumulative": 148
+    },
+    {
+      "score": 431,
+      "cumulative": 144
+    },
+    {
+      "score": 430,
+      "cumulative": 147
+    },
+    {
+      "score": 429,
+      "cumulative": 147
+    },
+    {
+      "score": 428,
+      "cumulative": 148
+    },
+    {
+      "score": 427,
+      "cumulative": 135
+    },
+    {
+      "score": 426,
+      "cumulative": 128
+    },
+    {
+      "score": 425,
+      "cumulative": 142
+    },
+    {
+      "score": 424,
+      "cumulative": 148
+    },
+    {
+      "score": 423,
+      "cumulative": 150
+    },
+    {
+      "score": 422,
+      "cumulative": 149
+    },
+    {
+      "score": 421,
+      "cumulative": 133
+    },
+    {
+      "score": 420,
+      "cumulative": 137
+    },
+    {
+      "score": 419,
+      "cumulative": 129
+    },
+    {
+      "score": 418,
+      "cumulative": 118
+    },
+    {
+      "score": 417,
+      "cumulative": 143
+    },
+    {
+      "score": 416,
+      "cumulative": 124
+    },
+    {
+      "score": 415,
+      "cumulative": 121
+    },
+    {
+      "score": 414,
+      "cumulative": 107
+    },
+    {
+      "score": 413,
+      "cumulative": 120
+    },
+    {
+      "score": 412,
+      "cumulative": 100
+    },
+    {
+      "score": 411,
+      "cumulative": 114
+    },
+    {
+      "score": 410,
+      "cumulative": 117
+    },
+    {
+      "score": 409,
+      "cumulative": 102
+    },
+    {
+      "score": 408,
+      "cumulative": 114
+    },
+    {
+      "score": 407,
+      "cumulative": 124
+    },
+    {
+      "score": 406,
+      "cumulative": 135
+    },
+    {
+      "score": 405,
+      "cumulative": 111
+    },
+    {
+      "score": 404,
+      "cumulative": 105
+    },
+    {
+      "score": 403,
+      "cumulative": 128
+    },
+    {
+      "score": 402,
+      "cumulative": 107
+    },
+    {
+      "score": 401,
+      "cumulative": 97
+    },
+    {
+      "score": 400,
+      "cumulative": 116
+    },
+    {
+      "score": 390,
+      "cumulative": 987
+    },
+    {
+      "score": 380,
+      "cumulative": 880
+    },
+    {
+      "score": 370,
+      "cumulative": 764
+    },
+    {
+      "score": 360,
+      "cumulative": 691
+    },
+    {
+      "score": 350,
+      "cumulative": 563
+    },
+    {
+      "score": 340,
+      "cumulative": 474
+    },
+    {
+      "score": 330,
+      "cumulative": 385
+    },
+    {
+      "score": 320,
+      "cumulative": 277
+    },
+    {
+      "score": 310,
+      "cumulative": 237
+    },
+    {
+      "score": 300,
+      "cumulative": 176
+    },
+    {
+      "score": 290,
+      "cumulative": 164
+    },
+    {
+      "score": 280,
+      "cumulative": 118
+    },
+    {
+      "score": 270,
+      "cumulative": 114
+    },
+    {
+      "score": 260,
+      "cumulative": 77
+    },
+    {
+      "score": 250,
+      "cumulative": 59
+    },
+    {
+      "score": 240,
+      "cumulative": 28
+    },
+    {
+      "score": 230,
+      "cumulative": 33
+    },
+    {
+      "score": 220,
+      "cumulative": 27
+    },
+    {
+      "score": 210,
+      "cumulative": 18
+    },
+    {
+      "score": 200,
+      "cumulative": 13
+    },
+    {
+      "score": 190,
+      "cumulative": 16
+    },
+    {
+      "score": 180,
+      "cumulative": 12
+    },
+    {
+      "score": 170,
+      "cumulative": 10
+    },
+    {
+      "score": 160,
+      "cumulative": 10
+    },
+    {
+      "score": 150,
+      "cumulative": 4
+    },
+    {
+      "score": 140,
+      "cumulative": 11
+    },
+    {
+      "score": 130,
+      "cumulative": 7
+    },
+    {
+      "score": 120,
+      "cumulative": 11
+    },
+    {
+      "score": 110,
+      "cumulative": 12
+    },
+    {
+      "score": 100,
+      "cumulative": 13
+    },
+    {
+      "score": 301,
+      "cumulative": 160
+    },
+    {
+      "score": 300,
+      "cumulative": 170
+    },
+    {
+      "score": 299,
+      "cumulative": 163
+    },
+    {
+      "score": 298,
+      "cumulative": 171
+    },
+    {
+      "score": 297,
+      "cumulative": 165
+    },
+    {
+      "score": 296,
+      "cumulative": 159
+    },
+    {
+      "score": 295,
+      "cumulative": 147
+    },
+    {
+      "score": 294,
+      "cumulative": 184
+    },
+    {
+      "score": 293,
+      "cumulative": 177
+    },
+    {
+      "score": 292,
+      "cumulative": 170
+    },
+    {
+      "score": 291,
+      "cumulative": 185
+    },
+    {
+      "score": 290,
+      "cumulative": 192
+    },
+    {
+      "score": 289,
+      "cumulative": 149
+    },
+    {
+      "score": 288,
+      "cumulative": 164
+    },
+    {
+      "score": 287,
+      "cumulative": 166
+    },
+    {
+      "score": 286,
+      "cumulative": 169
+    },
+    {
+      "score": 285,
+      "cumulative": 156
+    },
+    {
+      "score": 284,
+      "cumulative": 171
+    },
+    {
+      "score": 283,
+      "cumulative": 169
+    },
+    {
+      "score": 282,
+      "cumulative": 134
+    },
+    {
+      "score": 281,
+      "cumulative": 166
+    },
+    {
+      "score": 280,
+      "cumulative": 131
+    },
+    {
+      "score": 279,
+      "cumulative": 142
+    },
+    {
+      "score": 278,
+      "cumulative": 151
+    },
+    {
+      "score": 277,
+      "cumulative": 152
+    },
+    {
+      "score": 276,
+      "cumulative": 158
+    },
+    {
+      "score": 275,
+      "cumulative": 151
+    },
+    {
+      "score": 274,
+      "cumulative": 130
+    },
+    {
+      "score": 273,
+      "cumulative": 145
+    },
+    {
+      "score": 272,
+      "cumulative": 131
+    },
+    {
+      "score": 271,
+      "cumulative": 131
+    },
+    {
+      "score": 270,
+      "cumulative": 149
+    },
+    {
+      "score": 269,
+      "cumulative": 149
+    },
+    {
+      "score": 268,
+      "cumulative": 128
+    },
+    {
+      "score": 267,
+      "cumulative": 127
+    },
+    {
+      "score": 266,
+      "cumulative": 118
+    },
+    {
+      "score": 265,
+      "cumulative": 121
+    },
+    {
+      "score": 264,
+      "cumulative": 126
+    },
+    {
+      "score": 263,
+      "cumulative": 122
+    },
+    {
+      "score": 262,
+      "cumulative": 137
+    },
+    {
+      "score": 261,
+      "cumulative": 110
+    },
+    {
+      "score": 260,
+      "cumulative": 110
+    },
+    {
+      "score": 259,
+      "cumulative": 135
+    },
+    {
+      "score": 258,
+      "cumulative": 126
+    },
+    {
+      "score": 257,
+      "cumulative": 117
+    },
+    {
+      "score": 256,
+      "cumulative": 119
+    },
+    {
+      "score": 255,
+      "cumulative": 125
+    },
+    {
+      "score": 254,
+      "cumulative": 141
+    },
+    {
+      "score": 253,
+      "cumulative": 131
+    },
+    {
+      "score": 252,
+      "cumulative": 121
+    },
+    {
+      "score": 251,
+      "cumulative": 115
+    },
+    {
+      "score": 250,
+      "cumulative": 135
+    },
+    {
+      "score": 249,
+      "cumulative": 119
+    },
+    {
+      "score": 248,
+      "cumulative": 104
+    },
+    {
+      "score": 247,
+      "cumulative": 112
+    },
+    {
+      "score": 246,
+      "cumulative": 124
+    },
+    {
+      "score": 245,
+      "cumulative": 95
+    },
+    {
+      "score": 244,
+      "cumulative": 111
+    },
+    {
+      "score": 243,
+      "cumulative": 96
+    },
+    {
+      "score": 242,
+      "cumulative": 95
+    },
+    {
+      "score": 241,
+      "cumulative": 90
+    },
+    {
+      "score": 240,
+      "cumulative": 110
+    },
+    {
+      "score": 239,
+      "cumulative": 85
+    },
+    {
+      "score": 238,
+      "cumulative": 96
+    },
+    {
+      "score": 237,
+      "cumulative": 88
+    },
+    {
+      "score": 236,
+      "cumulative": 91
+    },
+    {
+      "score": 235,
+      "cumulative": 96
+    },
+    {
+      "score": 234,
+      "cumulative": 73
+    },
+    {
+      "score": 233,
+      "cumulative": 71
+    },
+    {
+      "score": 232,
+      "cumulative": 70
+    },
+    {
+      "score": 231,
+      "cumulative": 79
+    },
+    {
+      "score": 230,
+      "cumulative": 104
+    },
+    {
+      "score": 229,
+      "cumulative": 85
+    },
+    {
+      "score": 228,
+      "cumulative": 82
+    },
+    {
+      "score": 227,
+      "cumulative": 80
+    },
+    {
+      "score": 226,
+      "cumulative": 52
+    },
+    {
+      "score": 225,
+      "cumulative": 67
+    },
+    {
+      "score": 224,
+      "cumulative": 75
+    },
+    {
+      "score": 223,
+      "cumulative": 74
+    },
+    {
+      "score": 222,
+      "cumulative": 66
+    },
+    {
+      "score": 221,
+      "cumulative": 69
+    },
+    {
+      "score": 220,
+      "cumulative": 49
+    },
+    {
+      "score": 219,
+      "cumulative": 63
+    },
+    {
+      "score": 218,
+      "cumulative": 57
+    },
+    {
+      "score": 217,
+      "cumulative": 65
+    },
+    {
+      "score": 216,
+      "cumulative": 66
+    },
+    {
+      "score": 215,
+      "cumulative": 51
+    },
+    {
+      "score": 214,
+      "cumulative": 53
+    },
+    {
+      "score": 213,
+      "cumulative": 58
+    },
+    {
+      "score": 212,
+      "cumulative": 43
+    },
+    {
+      "score": 211,
+      "cumulative": 41
+    },
+    {
+      "score": 210,
+      "cumulative": 54
+    },
+    {
+      "score": 209,
+      "cumulative": 49
+    },
+    {
+      "score": 208,
+      "cumulative": 36
+    },
+    {
+      "score": 207,
+      "cumulative": 37
+    },
+    {
+      "score": 206,
+      "cumulative": 43
+    },
+    {
+      "score": 205,
+      "cumulative": 36
+    },
+    {
+      "score": 204,
+      "cumulative": 36
+    },
+    {
+      "score": 203,
+      "cumulative": 47
+    },
+    {
+      "score": 202,
+      "cumulative": 44
+    },
+    {
+      "score": 201,
+      "cumulative": 27
+    },
+    {
+      "score": 200,
+      "cumulative": 43
+    },
+    {
+      "score": 199,
+      "cumulative": 28
+    },
+    {
+      "score": 198,
+      "cumulative": 28
+    },
+    {
+      "score": 197,
+      "cumulative": 21
+    },
+    {
+      "score": 196,
+      "cumulative": 31
+    },
+    {
+      "score": 195,
+      "cumulative": 27
+    },
+    {
+      "score": 194,
+      "cumulative": 13
+    },
+    {
+      "score": 193,
+      "cumulative": 20
+    },
+    {
+      "score": 192,
+      "cumulative": 17
+    },
+    {
+      "score": 191,
+      "cumulative": 17
+    },
+    {
+      "score": 190,
+      "cumulative": 12
+    },
+    {
+      "score": 189,
+      "cumulative": 20
+    },
+    {
+      "score": 188,
+      "cumulative": 16
+    },
+    {
+      "score": 187,
+      "cumulative": 15
+    },
+    {
+      "score": 186,
+      "cumulative": 11
+    },
+    {
+      "score": 185,
+      "cumulative": 20
+    },
+    {
+      "score": 184,
+      "cumulative": 10
+    },
+    {
+      "score": 183,
+      "cumulative": 9
+    },
+    {
+      "score": 182,
+      "cumulative": 11
+    },
+    {
+      "score": 181,
+      "cumulative": 7
+    },
+    {
+      "score": 180,
+      "cumulative": 8
+    },
+    {
+      "score": 179,
+      "cumulative": 10
+    },
+    {
+      "score": 178,
+      "cumulative": 8
+    },
+    {
+      "score": 177,
+      "cumulative": 7
+    },
+    {
+      "score": 176,
+      "cumulative": 11
+    },
+    {
+      "score": 175,
+      "cumulative": 7
+    },
+    {
+      "score": 174,
+      "cumulative": 4
+    },
+    {
+      "score": 173,
+      "cumulative": 4
+    },
+    {
+      "score": 172,
+      "cumulative": 8
+    },
+    {
+      "score": 171,
+      "cumulative": 8
+    },
+    {
+      "score": 170,
+      "cumulative": 13
+    },
+    {
+      "score": 169,
+      "cumulative": 4
+    },
+    {
+      "score": 168,
+      "cumulative": 4
+    },
+    {
+      "score": 167,
+      "cumulative": 6
+    },
+    {
+      "score": 166,
+      "cumulative": 3
+    },
+    {
+      "score": 165,
+      "cumulative": 6
+    },
+    {
+      "score": 164,
+      "cumulative": 5
+    },
+    {
+      "score": 163,
+      "cumulative": 5
+    },
+    {
+      "score": 162,
+      "cumulative": 2
+    },
+    {
+      "score": 160,
+      "cumulative": 4
+    },
+    {
+      "score": 159,
+      "cumulative": 3
+    },
+    {
+      "score": 158,
+      "cumulative": 4
+    },
+    {
+      "score": 157,
+      "cumulative": 3
+    },
+    {
+      "score": 156,
+      "cumulative": 2
+    },
+    {
+      "score": 155,
+      "cumulative": 3
+    },
+    {
+      "score": 154,
+      "cumulative": 3
+    },
+    {
+      "score": 153,
+      "cumulative": 1
+    },
+    {
+      "score": 151,
+      "cumulative": 2
+    },
+    {
+      "score": 150,
+      "cumulative": 1
+    },
+    {
+      "score": 149,
+      "cumulative": 2
+    },
+    {
+      "score": 148,
+      "cumulative": 2
+    },
+    {
+      "score": 147,
+      "cumulative": 1
+    },
+    {
+      "score": 146,
+      "cumulative": 2
+    },
+    {
+      "score": 144,
+      "cumulative": 1
+    },
+    {
+      "score": 143,
+      "cumulative": 2
+    },
+    {
+      "score": 142,
+      "cumulative": 1
+    },
+    {
+      "score": 139,
+      "cumulative": 3
+    },
+    {
+      "score": 138,
+      "cumulative": 2
+    },
+    {
+      "score": 136,
+      "cumulative": 1
+    },
+    {
+      "score": 135,
+      "cumulative": 1
+    },
+    {
+      "score": 133,
+      "cumulative": 3
+    },
+    {
+      "score": 132,
+      "cumulative": 1
+    },
+    {
+      "score": 130,
+      "cumulative": 1
+    },
+    {
+      "score": 129,
+      "cumulative": 3
+    },
+    {
+      "score": 127,
+      "cumulative": 1
+    },
+    {
+      "score": 115,
+      "cumulative": 1
+    },
+    {
+      "score": 111,
+      "cumulative": 1
+    },
+    {
+      "score": 106,
+      "cumulative": 1
+    },
+    {
+      "score": 102,
+      "cumulative": 1
+    },
+    {
+      "score": 161,
+      "cumulative": 106
+    },
+    {
+      "score": 160,
+      "cumulative": 107
+    },
+    {
+      "score": 159,
+      "cumulative": 112
+    },
+    {
+      "score": 158,
+      "cumulative": 117
+    },
+    {
+      "score": 157,
+      "cumulative": 100
+    },
+    {
+      "score": 156,
+      "cumulative": 124
+    },
+    {
+      "score": 155,
+      "cumulative": 121
+    },
+    {
+      "score": 154,
+      "cumulative": 113
+    },
+    {
+      "score": 153,
+      "cumulative": 112
+    },
+    {
+      "score": 152,
+      "cumulative": 136
+    },
+    {
+      "score": 151,
+      "cumulative": 119
+    },
+    {
+      "score": 150,
+      "cumulative": 121
+    },
+    {
+      "score": 149,
+      "cumulative": 146
+    },
+    {
+      "score": 148,
+      "cumulative": 122
+    },
+    {
+      "score": 147,
+      "cumulative": 111
+    },
+    {
+      "score": 146,
+      "cumulative": 108
+    },
+    {
+      "score": 145,
+      "cumulative": 119
+    },
+    {
+      "score": 144,
+      "cumulative": 120
+    },
+    {
+      "score": 143,
+      "cumulative": 139
+    },
+    {
+      "score": 142,
+      "cumulative": 142
+    },
+    {
+      "score": 141,
+      "cumulative": 158
+    },
+    {
+      "score": 140,
+      "cumulative": 166
+    },
+    {
+      "score": 139,
+      "cumulative": 157
+    },
+    {
+      "score": 138,
+      "cumulative": 169
+    },
+    {
+      "score": 137,
+      "cumulative": 165
+    },
+    {
+      "score": 136,
+      "cumulative": 163
+    },
+    {
+      "score": 135,
+      "cumulative": 177
+    },
+    {
+      "score": 134,
+      "cumulative": 149
+    },
+    {
+      "score": 133,
+      "cumulative": 164
+    },
+    {
+      "score": 132,
+      "cumulative": 171
+    },
+    {
+      "score": 131,
+      "cumulative": 190
+    },
+    {
+      "score": 130,
+      "cumulative": 199
+    },
+    {
+      "score": 129,
+      "cumulative": 184
+    },
+    {
+      "score": 128,
+      "cumulative": 192
+    },
+    {
+      "score": 127,
+      "cumulative": 193
+    },
+    {
+      "score": 126,
+      "cumulative": 190
+    },
+    {
+      "score": 125,
+      "cumulative": 200
+    },
+    {
+      "score": 124,
+      "cumulative": 198
+    },
+    {
+      "score": 123,
+      "cumulative": 194
+    },
+    {
+      "score": 122,
+      "cumulative": 234
+    },
+    {
+      "score": 121,
+      "cumulative": 191
+    },
+    {
+      "score": 120,
+      "cumulative": 202
+    },
+    {
+      "score": 119,
+      "cumulative": 217
+    },
+    {
+      "score": 118,
+      "cumulative": 212
+    },
+    {
+      "score": 117,
+      "cumulative": 244
+    },
+    {
+      "score": 116,
+      "cumulative": 226
+    },
+    {
+      "score": 115,
+      "cumulative": 220
+    },
+    {
+      "score": 114,
+      "cumulative": 193
+    },
+    {
+      "score": 113,
+      "cumulative": 211
+    },
+    {
+      "score": 112,
+      "cumulative": 206
+    },
+    {
+      "score": 111,
+      "cumulative": 219
+    },
+    {
+      "score": 110,
+      "cumulative": 205
+    },
+    {
+      "score": 109,
+      "cumulative": 171
+    },
+    {
+      "score": 108,
+      "cumulative": 221
+    },
+    {
+      "score": 107,
+      "cumulative": 183
+    },
+    {
+      "score": 106,
+      "cumulative": 175
+    },
+    {
+      "score": 105,
+      "cumulative": 180
+    },
+    {
+      "score": 104,
+      "cumulative": 157
+    },
+    {
+      "score": 103,
+      "cumulative": 206
+    },
+    {
+      "score": 102,
+      "cumulative": 154
+    },
+    {
+      "score": 101,
+      "cumulative": 203
+    },
+    {
+      "score": 152,
+      "cumulative": 149
+    },
+    {
+      "score": 151,
+      "cumulative": 108
+    },
+    {
+      "score": 150,
+      "cumulative": 127
+    },
+    {
+      "score": 149,
+      "cumulative": 112
+    },
+    {
+      "score": 148,
+      "cumulative": 122
+    },
+    {
+      "score": 147,
+      "cumulative": 103
+    },
+    {
+      "score": 146,
+      "cumulative": 119
+    },
+    {
+      "score": 145,
+      "cumulative": 114
+    },
+    {
+      "score": 144,
+      "cumulative": 108
+    },
+    {
+      "score": 143,
+      "cumulative": 83
+    },
+    {
+      "score": 142,
+      "cumulative": 100
+    },
+    {
+      "score": 141,
+      "cumulative": 91
+    },
+    {
+      "score": 140,
+      "cumulative": 102
+    },
+    {
+      "score": 139,
+      "cumulative": 91
+    },
+    {
+      "score": 138,
+      "cumulative": 76
+    },
+    {
+      "score": 137,
+      "cumulative": 80
+    },
+    {
+      "score": 136,
+      "cumulative": 79
+    },
+    {
+      "score": 135,
+      "cumulative": 84
+    },
+    {
+      "score": 134,
+      "cumulative": 65
+    },
+    {
+      "score": 133,
+      "cumulative": 74
+    },
+    {
+      "score": 132,
+      "cumulative": 66
+    },
+    {
+      "score": 131,
+      "cumulative": 71
+    },
+    {
+      "score": 130,
+      "cumulative": 79
+    },
+    {
+      "score": 129,
+      "cumulative": 62
+    },
+    {
+      "score": 128,
+      "cumulative": 58
+    },
+    {
+      "score": 127,
+      "cumulative": 61
+    },
+    {
+      "score": 126,
+      "cumulative": 48
+    },
+    {
+      "score": 125,
+      "cumulative": 47
+    },
+    {
+      "score": 124,
+      "cumulative": 52
+    },
+    {
+      "score": 123,
+      "cumulative": 53
+    },
+    {
+      "score": 122,
+      "cumulative": 35
+    },
+    {
+      "score": 121,
+      "cumulative": 46
+    },
+    {
+      "score": 120,
+      "cumulative": 50
+    },
+    {
+      "score": 119,
+      "cumulative": 38
+    },
+    {
+      "score": 118,
+      "cumulative": 46
+    },
+    {
+      "score": 117,
+      "cumulative": 46
+    },
+    {
+      "score": 116,
+      "cumulative": 36
+    },
+    {
+      "score": 115,
+      "cumulative": 46
+    },
+    {
+      "score": 114,
+      "cumulative": 39
+    },
+    {
+      "score": 113,
+      "cumulative": 41
+    },
+    {
+      "score": 112,
+      "cumulative": 33
+    },
+    {
+      "score": 111,
+      "cumulative": 29
+    },
+    {
+      "score": 110,
+      "cumulative": 29
+    },
+    {
+      "score": 109,
+      "cumulative": 28
+    },
+    {
+      "score": 108,
+      "cumulative": 20
+    },
+    {
+      "score": 107,
+      "cumulative": 27
+    },
+    {
+      "score": 106,
+      "cumulative": 25
+    },
+    {
+      "score": 105,
+      "cumulative": 26
+    },
+    {
+      "score": 104,
+      "cumulative": 23
+    },
+    {
+      "score": 103,
+      "cumulative": 26
+    },
+    {
+      "score": 102,
+      "cumulative": 18
+    },
+    {
+      "score": 101,
+      "cumulative": 25
+    },
+    {
+      "score": 100,
+      "cumulative": 28
+    }
+  ],
+  "2024": [
+    {
+      "score": 700,
+      "cumulative": 117
+    },
+    {
+      "score": 699,
+      "cumulative": 132
+    },
+    {
+      "score": 698,
+      "cumulative": 148
+    },
+    {
+      "score": 697,
+      "cumulative": 165
+    },
+    {
+      "score": 696,
+      "cumulative": 183
+    },
+    {
+      "score": 695,
+      "cumulative": 202
+    },
+    {
+      "score": 694,
+      "cumulative": 225
+    },
+    {
+      "score": 693,
+      "cumulative": 251
+    },
+    {
+      "score": 692,
+      "cumulative": 278
+    },
+    {
+      "score": 691,
+      "cumulative": 327
+    },
+    {
+      "score": 690,
+      "cumulative": 354
+    },
+    {
+      "score": 689,
+      "cumulative": 384
+    },
+    {
+      "score": 688,
+      "cumulative": 423
+    },
+    {
+      "score": 687,
+      "cumulative": 448
+    },
+    {
+      "score": 686,
+      "cumulative": 478
+    },
+    {
+      "score": 685,
+      "cumulative": 522
+    },
+    {
+      "score": 684,
+      "cumulative": 569
+    },
+    {
+      "score": 683,
+      "cumulative": 625
+    },
+    {
+      "score": 682,
+      "cumulative": 671
+    },
+    {
+      "score": 681,
+      "cumulative": 722
+    },
+    {
+      "score": 680,
+      "cumulative": 764
+    },
+    {
+      "score": 679,
+      "cumulative": 813
+    },
+    {
+      "score": 678,
+      "cumulative": 872
+    },
+    {
+      "score": 677,
+      "cumulative": 932
+    },
+    {
+      "score": 676,
+      "cumulative": 996
+    },
+    {
+      "score": 675,
+      "cumulative": 1077
+    },
+    {
+      "score": 674,
+      "cumulative": 1138
+    },
+    {
+      "score": 673,
+      "cumulative": 1204
+    },
+    {
+      "score": 672,
+      "cumulative": 1261
+    },
+    {
+      "score": 671,
+      "cumulative": 1343
+    },
+    {
+      "score": 670,
+      "cumulative": 1420
+    },
+    {
+      "score": 669,
+      "cumulative": 1478
+    },
+    {
+      "score": 668,
+      "cumulative": 1557
+    },
+    {
+      "score": 667,
+      "cumulative": 1617
+    },
+    {
+      "score": 666,
+      "cumulative": 1704
+    },
+    {
+      "score": 665,
+      "cumulative": 1776
+    },
+    {
+      "score": 664,
+      "cumulative": 1860
+    },
+    {
+      "score": 663,
+      "cumulative": 1949
+    },
+    {
+      "score": 662,
+      "cumulative": 2036
+    },
+    {
+      "score": 661,
+      "cumulative": 2118
+    },
+    {
+      "score": 660,
+      "cumulative": 2223
+    },
+    {
+      "score": 659,
+      "cumulative": 2302
+    },
+    {
+      "score": 658,
+      "cumulative": 2395
+    },
+    {
+      "score": 657,
+      "cumulative": 2491
+    },
+    {
+      "score": 656,
+      "cumulative": 2592
+    },
+    {
+      "score": 655,
+      "cumulative": 2687
+    },
+    {
+      "score": 654,
+      "cumulative": 2776
+    },
+    {
+      "score": 653,
+      "cumulative": 2876
+    },
+    {
+      "score": 652,
+      "cumulative": 2976
+    },
+    {
+      "score": 651,
+      "cumulative": 3065
+    },
+    {
+      "score": 650,
+      "cumulative": 3176
+    },
+    {
+      "score": 649,
+      "cumulative": 3267
+    },
+    {
+      "score": 648,
+      "cumulative": 3382
+    },
+    {
+      "score": 647,
+      "cumulative": 3504
+    },
+    {
+      "score": 646,
+      "cumulative": 3611
+    },
+    {
+      "score": 645,
+      "cumulative": 3726
+    },
+    {
+      "score": 644,
+      "cumulative": 3844
+    },
+    {
+      "score": 643,
+      "cumulative": 3980
+    },
+    {
+      "score": 642,
+      "cumulative": 4108
+    },
+    {
+      "score": 641,
+      "cumulative": 4239
+    },
+    {
+      "score": 640,
+      "cumulative": 4365
+    },
+    {
+      "score": 639,
+      "cumulative": 4478
+    },
+    {
+      "score": 638,
+      "cumulative": 4633
+    },
+    {
+      "score": 637,
+      "cumulative": 4789
+    },
+    {
+      "score": 636,
+      "cumulative": 4929
+    },
+    {
+      "score": 635,
+      "cumulative": 5055
+    },
+    {
+      "score": 634,
+      "cumulative": 5176
+    },
+    {
+      "score": 633,
+      "cumulative": 5307
+    },
+    {
+      "score": 632,
+      "cumulative": 5467
+    },
+    {
+      "score": 631,
+      "cumulative": 5623
+    },
+    {
+      "score": 630,
+      "cumulative": 5783
+    },
+    {
+      "score": 629,
+      "cumulative": 5925
+    },
+    {
+      "score": 628,
+      "cumulative": 6085
+    },
+    {
+      "score": 627,
+      "cumulative": 6215
+    },
+    {
+      "score": 626,
+      "cumulative": 6380
+    },
+    {
+      "score": 625,
+      "cumulative": 6546
+    },
+    {
+      "score": 624,
+      "cumulative": 6693
+    },
+    {
+      "score": 623,
+      "cumulative": 6848
+    },
+    {
+      "score": 622,
+      "cumulative": 7001
+    },
+    {
+      "score": 621,
+      "cumulative": 7172
+    },
+    {
+      "score": 620,
+      "cumulative": 7342
+    },
+    {
+      "score": 619,
+      "cumulative": 7491
+    },
+    {
+      "score": 618,
+      "cumulative": 7651
+    },
+    {
+      "score": 617,
+      "cumulative": 7807
+    },
+    {
+      "score": 616,
+      "cumulative": 7980
+    },
+    {
+      "score": 615,
+      "cumulative": 8152
+    },
+    {
+      "score": 614,
+      "cumulative": 8294
+    },
+    {
+      "score": 613,
+      "cumulative": 8472
+    },
+    {
+      "score": 612,
+      "cumulative": 8660
+    },
+    {
+      "score": 611,
+      "cumulative": 8842
+    },
+    {
+      "score": 610,
+      "cumulative": 9022
+    },
+    {
+      "score": 609,
+      "cumulative": 9179
+    },
+    {
+      "score": 608,
+      "cumulative": 9333
+    },
+    {
+      "score": 607,
+      "cumulative": 9499
+    },
+    {
+      "score": 606,
+      "cumulative": 9678
+    },
+    {
+      "score": 605,
+      "cumulative": 9850
+    },
+    {
+      "score": 604,
+      "cumulative": 10041
+    },
+    {
+      "score": 603,
+      "cumulative": 10213
+    },
+    {
+      "score": 602,
+      "cumulative": 10383
+    },
+    {
+      "score": 601,
+      "cumulative": 10585
+    },
+    {
+      "score": 600,
+      "cumulative": 10787
+    },
+    {
+      "score": 599,
+      "cumulative": 10980
+    },
+    {
+      "score": 598,
+      "cumulative": 11157
+    },
+    {
+      "score": 597,
+      "cumulative": 11348
+    },
+    {
+      "score": 596,
+      "cumulative": 11548
+    },
+    {
+      "score": 595,
+      "cumulative": 11725
+    },
+    {
+      "score": 594,
+      "cumulative": 11907
+    },
+    {
+      "score": 593,
+      "cumulative": 12095
+    },
+    {
+      "score": 592,
+      "cumulative": 12263
+    },
+    {
+      "score": 591,
+      "cumulative": 12433
+    },
+    {
+      "score": 590,
+      "cumulative": 12614
+    },
+    {
+      "score": 589,
+      "cumulative": 12794
+    },
+    {
+      "score": 588,
+      "cumulative": 12980
+    },
+    {
+      "score": 587,
+      "cumulative": 13194
+    },
+    {
+      "score": 586,
+      "cumulative": 13407
+    },
+    {
+      "score": 585,
+      "cumulative": 13610
+    },
+    {
+      "score": 584,
+      "cumulative": 13797
+    },
+    {
+      "score": 583,
+      "cumulative": 14003
+    },
+    {
+      "score": 582,
+      "cumulative": 14198
+    },
+    {
+      "score": 581,
+      "cumulative": 14402
+    },
+    {
+      "score": 580,
+      "cumulative": 14596
+    },
+    {
+      "score": 579,
+      "cumulative": 14812
+    },
+    {
+      "score": 578,
+      "cumulative": 15033
+    },
+    {
+      "score": 577,
+      "cumulative": 15224
+    },
+    {
+      "score": 576,
+      "cumulative": 15428
+    },
+    {
+      "score": 575,
+      "cumulative": 15638
+    },
+    {
+      "score": 574,
+      "cumulative": 15859
+    },
+    {
+      "score": 573,
+      "cumulative": 16069
+    },
+    {
+      "score": 572,
+      "cumulative": 16267
+    },
+    {
+      "score": 571,
+      "cumulative": 16481
+    },
+    {
+      "score": 570,
+      "cumulative": 16658
+    },
+    {
+      "score": 569,
+      "cumulative": 16863
+    },
+    {
+      "score": 568,
+      "cumulative": 17101
+    },
+    {
+      "score": 567,
+      "cumulative": 17299
+    },
+    {
+      "score": 566,
+      "cumulative": 17509
+    },
+    {
+      "score": 565,
+      "cumulative": 17728
+    },
+    {
+      "score": 564,
+      "cumulative": 17958
+    },
+    {
+      "score": 563,
+      "cumulative": 18175
+    },
+    {
+      "score": 562,
+      "cumulative": 18395
+    },
+    {
+      "score": 561,
+      "cumulative": 18566
+    },
+    {
+      "score": 560,
+      "cumulative": 18792
+    },
+    {
+      "score": 559,
+      "cumulative": 18983
+    },
+    {
+      "score": 558,
+      "cumulative": 19195
+    },
+    {
+      "score": 557,
+      "cumulative": 19422
+    },
+    {
+      "score": 556,
+      "cumulative": 19659
+    },
+    {
+      "score": 555,
+      "cumulative": 19867
+    },
+    {
+      "score": 554,
+      "cumulative": 20086
+    },
+    {
+      "score": 553,
+      "cumulative": 20311
+    },
+    {
+      "score": 552,
+      "cumulative": 20524
+    },
+    {
+      "score": 551,
+      "cumulative": 20749
+    },
+    {
+      "score": 550,
+      "cumulative": 20990
+    },
+    {
+      "score": 549,
+      "cumulative": 21198
+    },
+    {
+      "score": 548,
+      "cumulative": 21433
+    },
+    {
+      "score": 547,
+      "cumulative": 21659
+    },
+    {
+      "score": 546,
+      "cumulative": 21881
+    },
+    {
+      "score": 545,
+      "cumulative": 22074
+    },
+    {
+      "score": 544,
+      "cumulative": 22278
+    },
+    {
+      "score": 543,
+      "cumulative": 22476
+    },
+    {
+      "score": 542,
+      "cumulative": 22695
+    },
+    {
+      "score": 541,
+      "cumulative": 22915
+    },
+    {
+      "score": 540,
+      "cumulative": 23122
+    },
+    {
+      "score": 539,
+      "cumulative": 23365
+    },
+    {
+      "score": 538,
+      "cumulative": 23607
+    },
+    {
+      "score": 537,
+      "cumulative": 23824
+    },
+    {
+      "score": 536,
+      "cumulative": 24052
+    },
+    {
+      "score": 535,
+      "cumulative": 24276
+    },
+    {
+      "score": 534,
+      "cumulative": 24493
+    },
+    {
+      "score": 533,
+      "cumulative": 24746
+    },
+    {
+      "score": 532,
+      "cumulative": 24976
+    },
+    {
+      "score": 531,
+      "cumulative": 25202
+    },
+    {
+      "score": 530,
+      "cumulative": 25414
+    },
+    {
+      "score": 529,
+      "cumulative": 25630
+    },
+    {
+      "score": 528,
+      "cumulative": 25842
+    },
+    {
+      "score": 527,
+      "cumulative": 26065
+    },
+    {
+      "score": 526,
+      "cumulative": 26285
+    },
+    {
+      "score": 525,
+      "cumulative": 26546
+    },
+    {
+      "score": 524,
+      "cumulative": 26772
+    },
+    {
+      "score": 523,
+      "cumulative": 26996
+    },
+    {
+      "score": 522,
+      "cumulative": 27234
+    },
+    {
+      "score": 521,
+      "cumulative": 27493
+    },
+    {
+      "score": 520,
+      "cumulative": 27728
+    },
+    {
+      "score": 519,
+      "cumulative": 27941
+    },
+    {
+      "score": 518,
+      "cumulative": 28167
+    },
+    {
+      "score": 517,
+      "cumulative": 28417
+    },
+    {
+      "score": 516,
+      "cumulative": 28622
+    },
+    {
+      "score": 515,
+      "cumulative": 28850
+    },
+    {
+      "score": 514,
+      "cumulative": 29083
+    },
+    {
+      "score": 513,
+      "cumulative": 29317
+    },
+    {
+      "score": 512,
+      "cumulative": 29550
+    },
+    {
+      "score": 511,
+      "cumulative": 29771
+    },
+    {
+      "score": 510,
+      "cumulative": 29984
+    },
+    {
+      "score": 509,
+      "cumulative": 30177
+    },
+    {
+      "score": 508,
+      "cumulative": 30404
+    },
+    {
+      "score": 507,
+      "cumulative": 30652
+    },
+    {
+      "score": 506,
+      "cumulative": 30876
+    },
+    {
+      "score": 505,
+      "cumulative": 31121
+    },
+    {
+      "score": 504,
+      "cumulative": 31368
+    },
+    {
+      "score": 503,
+      "cumulative": 31574
+    },
+    {
+      "score": 502,
+      "cumulative": 31794
+    },
+    {
+      "score": 501,
+      "cumulative": 32011
+    },
+    {
+      "score": 500,
+      "cumulative": 32208
+    },
+    {
+      "score": 499,
+      "cumulative": 32443
+    },
+    {
+      "score": 498,
+      "cumulative": 32667
+    },
+    {
+      "score": 497,
+      "cumulative": 32907
+    },
+    {
+      "score": 496,
+      "cumulative": 33127
+    },
+    {
+      "score": 495,
+      "cumulative": 33354
+    },
+    {
+      "score": 494,
+      "cumulative": 33572
+    },
+    {
+      "score": 493,
+      "cumulative": 33792
+    },
+    {
+      "score": 492,
+      "cumulative": 34007
+    },
+    {
+      "score": 491,
+      "cumulative": 34236
+    },
+    {
+      "score": 490,
+      "cumulative": 34462
+    },
+    {
+      "score": 489,
+      "cumulative": 34671
+    },
+    {
+      "score": 488,
+      "cumulative": 34896
+    },
+    {
+      "score": 487,
+      "cumulative": 35128
+    },
+    {
+      "score": 486,
+      "cumulative": 35338
+    },
+    {
+      "score": 485,
+      "cumulative": 35549
+    },
+    {
+      "score": 484,
+      "cumulative": 35756
+    },
+    {
+      "score": 483,
+      "cumulative": 35931
+    },
+    {
+      "score": 482,
+      "cumulative": 36158
+    },
+    {
+      "score": 481,
+      "cumulative": 36368
+    },
+    {
+      "score": 480,
+      "cumulative": 36562
+    },
+    {
+      "score": 479,
+      "cumulative": 36793
+    },
+    {
+      "score": 478,
+      "cumulative": 36997
+    },
+    {
+      "score": 477,
+      "cumulative": 37194
+    },
+    {
+      "score": 476,
+      "cumulative": 37407
+    },
+    {
+      "score": 475,
+      "cumulative": 37592
+    },
+    {
+      "score": 474,
+      "cumulative": 37807
+    },
+    {
+      "score": 473,
+      "cumulative": 38024
+    },
+    {
+      "score": 472,
+      "cumulative": 38232
+    },
+    {
+      "score": 471,
+      "cumulative": 38445
+    },
+    {
+      "score": 470,
+      "cumulative": 38635
+    },
+    {
+      "score": 469,
+      "cumulative": 38791
+    },
+    {
+      "score": 468,
+      "cumulative": 38997
+    },
+    {
+      "score": 467,
+      "cumulative": 39203
+    },
+    {
+      "score": 466,
+      "cumulative": 39390
+    },
+    {
+      "score": 465,
+      "cumulative": 39590
+    },
+    {
+      "score": 464,
+      "cumulative": 39774
+    },
+    {
+      "score": 463,
+      "cumulative": 39971
+    },
+    {
+      "score": 462,
+      "cumulative": 40150
+    },
+    {
+      "score": 461,
+      "cumulative": 40318
+    },
+    {
+      "score": 460,
+      "cumulative": 40513
+    },
+    {
+      "score": 459,
+      "cumulative": 40716
+    },
+    {
+      "score": 458,
+      "cumulative": 40890
+    },
+    {
+      "score": 457,
+      "cumulative": 41072
+    },
+    {
+      "score": 456,
+      "cumulative": 41255
+    },
+    {
+      "score": 455,
+      "cumulative": 41428
+    },
+    {
+      "score": 454,
+      "cumulative": 41604
+    },
+    {
+      "score": 453,
+      "cumulative": 41804
+    },
+    {
+      "score": 452,
+      "cumulative": 41971
+    },
+    {
+      "score": 451,
+      "cumulative": 42145
+    },
+    {
+      "score": 450,
+      "cumulative": 42314
+    },
+    {
+      "score": 449,
+      "cumulative": 42480
+    },
+    {
+      "score": 448,
+      "cumulative": 42678
+    },
+    {
+      "score": 447,
+      "cumulative": 42846
+    },
+    {
+      "score": 446,
+      "cumulative": 43022
+    },
+    {
+      "score": 445,
+      "cumulative": 43183
+    },
+    {
+      "score": 444,
+      "cumulative": 43369
+    },
+    {
+      "score": 443,
+      "cumulative": 43530
+    },
+    {
+      "score": 442,
+      "cumulative": 43685
+    },
+    {
+      "score": 441,
+      "cumulative": 43853
+    },
+    {
+      "score": 440,
+      "cumulative": 44020
+    },
+    {
+      "score": 439,
+      "cumulative": 44177
+    },
+    {
+      "score": 438,
+      "cumulative": 44347
+    },
+    {
+      "score": 437,
+      "cumulative": 44503
+    },
+    {
+      "score": 436,
+      "cumulative": 44652
+    },
+    {
+      "score": 435,
+      "cumulative": 44789
+    },
+    {
+      "score": 434,
+      "cumulative": 44923
+    },
+    {
+      "score": 433,
+      "cumulative": 45053
+    },
+    {
+      "score": 432,
+      "cumulative": 45214
+    },
+    {
+      "score": 431,
+      "cumulative": 45354
+    },
+    {
+      "score": 430,
+      "cumulative": 45521
+    },
+    {
+      "score": 429,
+      "cumulative": 45670
+    },
+    {
+      "score": 428,
+      "cumulative": 45815
+    },
+    {
+      "score": 427,
+      "cumulative": 45980
+    },
+    {
+      "score": 426,
+      "cumulative": 46112
+    },
+    {
+      "score": 425,
+      "cumulative": 46259
+    },
+    {
+      "score": 424,
+      "cumulative": 46413
+    },
+    {
+      "score": 423,
+      "cumulative": 46553
+    },
+    {
+      "score": 422,
+      "cumulative": 46676
+    },
+    {
+      "score": 421,
+      "cumulative": 46791
+    },
+    {
+      "score": 420,
+      "cumulative": 46921
+    },
+    {
+      "score": 419,
+      "cumulative": 47048
+    },
+    {
+      "score": 418,
+      "cumulative": 47177
+    },
+    {
+      "score": 417,
+      "cumulative": 47305
+    },
+    {
+      "score": 416,
+      "cumulative": 47418
+    },
+    {
+      "score": 415,
+      "cumulative": 47533
+    },
+    {
+      "score": 414,
+      "cumulative": 47645
+    },
+    {
+      "score": 413,
+      "cumulative": 47761
+    },
+    {
+      "score": 412,
+      "cumulative": 47871
+    },
+    {
+      "score": 411,
+      "cumulative": 47993
+    },
+    {
+      "score": 410,
+      "cumulative": 48091
+    },
+    {
+      "score": 409,
+      "cumulative": 48204
+    },
+    {
+      "score": 408,
+      "cumulative": 48326
+    },
+    {
+      "score": 407,
+      "cumulative": 48444
+    },
+    {
+      "score": 406,
+      "cumulative": 48564
+    },
+    {
+      "score": 405,
+      "cumulative": 48688
+    },
+    {
+      "score": 404,
+      "cumulative": 48800
+    },
+    {
+      "score": 403,
+      "cumulative": 48892
+    },
+    {
+      "score": 402,
+      "cumulative": 48996
+    },
+    {
+      "score": 401,
+      "cumulative": 49123
+    },
+    {
+      "score": 400,
+      "cumulative": 49230
+    }
+  ],
+  "2025": [
+    {
+      "score": 699,
+      "cumulative": 113
+    },
+    {
+      "score": 697,
+      "cumulative": 136
+    },
+    {
+      "score": 696,
+      "cumulative": 148
+    },
+    {
+      "score": 695,
+      "cumulative": 169
+    },
+    {
+      "score": 694,
+      "cumulative": 186
+    },
+    {
+      "score": 693,
+      "cumulative": 201
+    },
+    {
+      "score": 692,
+      "cumulative": 228
+    },
+    {
+      "score": 691,
+      "cumulative": 256
+    },
+    {
+      "score": 690,
+      "cumulative": 277
+    },
+    {
+      "score": 689,
+      "cumulative": 303
+    },
+    {
+      "score": 688,
+      "cumulative": 340
+    },
+    {
+      "score": 687,
+      "cumulative": 385
+    },
+    {
+      "score": 686,
+      "cumulative": 419
+    },
+    {
+      "score": 685,
+      "cumulative": 461
+    },
+    {
+      "score": 684,
+      "cumulative": 503
+    },
+    {
+      "score": 683,
+      "cumulative": 551
+    },
+    {
+      "score": 682,
+      "cumulative": 589
+    },
+    {
+      "score": 681,
+      "cumulative": 639
+    },
+    {
+      "score": 680,
+      "cumulative": 685
+    },
+    {
+      "score": 679,
+      "cumulative": 742
+    },
+    {
+      "score": 678,
+      "cumulative": 807
+    },
+    {
+      "score": 677,
+      "cumulative": 861
+    },
+    {
+      "score": 676,
+      "cumulative": 911
+    },
+    {
+      "score": 675,
+      "cumulative": 974
+    },
+    {
+      "score": 674,
+      "cumulative": 1029
+    },
+    {
+      "score": 673,
+      "cumulative": 1088
+    },
+    {
+      "score": 672,
+      "cumulative": 1157
+    },
+    {
+      "score": 671,
+      "cumulative": 1244
+    },
+    {
+      "score": 670,
+      "cumulative": 1328
+    },
+    {
+      "score": 669,
+      "cumulative": 1395
+    },
+    {
+      "score": 668,
+      "cumulative": 1474
+    },
+    {
+      "score": 667,
+      "cumulative": 1552
+    },
+    {
+      "score": 666,
+      "cumulative": 1630
+    },
+    {
+      "score": 665,
+      "cumulative": 1732
+    },
+    {
+      "score": 664,
+      "cumulative": 1800
+    },
+    {
+      "score": 663,
+      "cumulative": 1882
+    },
+    {
+      "score": 662,
+      "cumulative": 1961
+    },
+    {
+      "score": 661,
+      "cumulative": 2059
+    },
+    {
+      "score": 660,
+      "cumulative": 2153
+    },
+    {
+      "score": 659,
+      "cumulative": 2246
+    },
+    {
+      "score": 658,
+      "cumulative": 2331
+    },
+    {
+      "score": 657,
+      "cumulative": 2445
+    },
+    {
+      "score": 656,
+      "cumulative": 2540
+    },
+    {
+      "score": 655,
+      "cumulative": 2652
+    },
+    {
+      "score": 654,
+      "cumulative": 2767
+    },
+    {
+      "score": 653,
+      "cumulative": 2889
+    },
+    {
+      "score": 652,
+      "cumulative": 2999
+    },
+    {
+      "score": 651,
+      "cumulative": 3101
+    },
+    {
+      "score": 650,
+      "cumulative": 3203
+    },
+    {
+      "score": 649,
+      "cumulative": 3332
+    },
+    {
+      "score": 648,
+      "cumulative": 3461
+    },
+    {
+      "score": 647,
+      "cumulative": 3590
+    },
+    {
+      "score": 646,
+      "cumulative": 3712
+    },
+    {
+      "score": 645,
+      "cumulative": 3841
+    },
+    {
+      "score": 644,
+      "cumulative": 3976
+    },
+    {
+      "score": 643,
+      "cumulative": 4102
+    },
+    {
+      "score": 642,
+      "cumulative": 4245
+    },
+    {
+      "score": 641,
+      "cumulative": 4368
+    },
+    {
+      "score": 640,
+      "cumulative": 4517
+    },
+    {
+      "score": 639,
+      "cumulative": 4674
+    },
+    {
+      "score": 638,
+      "cumulative": 4834
+    },
+    {
+      "score": 637,
+      "cumulative": 4989
+    },
+    {
+      "score": 636,
+      "cumulative": 5139
+    },
+    {
+      "score": 635,
+      "cumulative": 5304
+    },
+    {
+      "score": 634,
+      "cumulative": 5441
+    },
+    {
+      "score": 633,
+      "cumulative": 5597
+    },
+    {
+      "score": 632,
+      "cumulative": 5749
+    },
+    {
+      "score": 631,
+      "cumulative": 5919
+    },
+    {
+      "score": 630,
+      "cumulative": 6087
+    },
+    {
+      "score": 629,
+      "cumulative": 6251
+    },
+    {
+      "score": 628,
+      "cumulative": 6399
+    },
+    {
+      "score": 627,
+      "cumulative": 6561
+    },
+    {
+      "score": 626,
+      "cumulative": 6740
+    },
+    {
+      "score": 625,
+      "cumulative": 6896
+    },
+    {
+      "score": 624,
+      "cumulative": 7064
+    },
+    {
+      "score": 623,
+      "cumulative": 7249
+    },
+    {
+      "score": 622,
+      "cumulative": 7440
+    },
+    {
+      "score": 621,
+      "cumulative": 7613
+    },
+    {
+      "score": 620,
+      "cumulative": 7804
+    },
+    {
+      "score": 619,
+      "cumulative": 7983
+    },
+    {
+      "score": 618,
+      "cumulative": 8158
+    },
+    {
+      "score": 617,
+      "cumulative": 8325
+    },
+    {
+      "score": 616,
+      "cumulative": 8526
+    },
+    {
+      "score": 615,
+      "cumulative": 8721
+    },
+    {
+      "score": 614,
+      "cumulative": 8923
+    },
+    {
+      "score": 613,
+      "cumulative": 9134
+    },
+    {
+      "score": 612,
+      "cumulative": 9327
+    },
+    {
+      "score": 611,
+      "cumulative": 9523
+    },
+    {
+      "score": 610,
+      "cumulative": 9714
+    },
+    {
+      "score": 609,
+      "cumulative": 9914
+    },
+    {
+      "score": 608,
+      "cumulative": 10111
+    },
+    {
+      "score": 607,
+      "cumulative": 10332
+    },
+    {
+      "score": 606,
+      "cumulative": 10538
+    },
+    {
+      "score": 605,
+      "cumulative": 10753
+    },
+    {
+      "score": 604,
+      "cumulative": 10979
+    },
+    {
+      "score": 603,
+      "cumulative": 11195
+    },
+    {
+      "score": 602,
+      "cumulative": 11426
+    },
+    {
+      "score": 601,
+      "cumulative": 11659
+    },
+    {
+      "score": 600,
+      "cumulative": 11883
+    },
+    {
+      "score": 599,
+      "cumulative": 12103
+    },
+    {
+      "score": 598,
+      "cumulative": 12318
+    },
+    {
+      "score": 597,
+      "cumulative": 12555
+    },
+    {
+      "score": 596,
+      "cumulative": 12777
+    },
+    {
+      "score": 595,
+      "cumulative": 13015
+    },
+    {
+      "score": 594,
+      "cumulative": 13220
+    },
+    {
+      "score": 593,
+      "cumulative": 13436
+    },
+    {
+      "score": 592,
+      "cumulative": 13650
+    },
+    {
+      "score": 591,
+      "cumulative": 13897
+    },
+    {
+      "score": 590,
+      "cumulative": 14102
+    },
+    {
+      "score": 589,
+      "cumulative": 14358
+    },
+    {
+      "score": 588,
+      "cumulative": 14588
+    },
+    {
+      "score": 587,
+      "cumulative": 14810
+    },
+    {
+      "score": 586,
+      "cumulative": 15084
+    },
+    {
+      "score": 585,
+      "cumulative": 15321
+    },
+    {
+      "score": 584,
+      "cumulative": 15547
+    },
+    {
+      "score": 583,
+      "cumulative": 15792
+    },
+    {
+      "score": 582,
+      "cumulative": 16019
+    },
+    {
+      "score": 581,
+      "cumulative": 16237
+    },
+    {
+      "score": 580,
+      "cumulative": 16470
+    },
+    {
+      "score": 579,
+      "cumulative": 16724
+    },
+    {
+      "score": 578,
+      "cumulative": 17004
+    },
+    {
+      "score": 577,
+      "cumulative": 17264
+    },
+    {
+      "score": 576,
+      "cumulative": 17506
+    },
+    {
+      "score": 575,
+      "cumulative": 17754
+    },
+    {
+      "score": 574,
+      "cumulative": 17970
+    },
+    {
+      "score": 573,
+      "cumulative": 18218
+    },
+    {
+      "score": 572,
+      "cumulative": 18465
+    },
+    {
+      "score": 571,
+      "cumulative": 18723
+    },
+    {
+      "score": 570,
+      "cumulative": 18955
+    },
+    {
+      "score": 569,
+      "cumulative": 19221
+    },
+    {
+      "score": 568,
+      "cumulative": 19488
+    },
+    {
+      "score": 567,
+      "cumulative": 19705
+    },
+    {
+      "score": 566,
+      "cumulative": 19949
+    },
+    {
+      "score": 565,
+      "cumulative": 20186
+    },
+    {
+      "score": 564,
+      "cumulative": 20465
+    },
+    {
+      "score": 563,
+      "cumulative": 20702
+    },
+    {
+      "score": 562,
+      "cumulative": 20953
+    },
+    {
+      "score": 561,
+      "cumulative": 21198
+    },
+    {
+      "score": 560,
+      "cumulative": 21423
+    },
+    {
+      "score": 559,
+      "cumulative": 21697
+    },
+    {
+      "score": 558,
+      "cumulative": 21957
+    },
+    {
+      "score": 557,
+      "cumulative": 22217
+    },
+    {
+      "score": 556,
+      "cumulative": 22479
+    },
+    {
+      "score": 555,
+      "cumulative": 22748
+    },
+    {
+      "score": 554,
+      "cumulative": 23002
+    },
+    {
+      "score": 553,
+      "cumulative": 23262
+    },
+    {
+      "score": 552,
+      "cumulative": 23531
+    },
+    {
+      "score": 551,
+      "cumulative": 23796
+    },
+    {
+      "score": 550,
+      "cumulative": 24089
+    },
+    {
+      "score": 549,
+      "cumulative": 24347
+    },
+    {
+      "score": 548,
+      "cumulative": 24611
+    },
+    {
+      "score": 547,
+      "cumulative": 24864
+    },
+    {
+      "score": 546,
+      "cumulative": 25137
+    },
+    {
+      "score": 545,
+      "cumulative": 25410
+    },
+    {
+      "score": 544,
+      "cumulative": 25678
+    },
+    {
+      "score": 543,
+      "cumulative": 25961
+    },
+    {
+      "score": 542,
+      "cumulative": 26244
+    },
+    {
+      "score": 541,
+      "cumulative": 26477
+    },
+    {
+      "score": 540,
+      "cumulative": 26718
+    },
+    {
+      "score": 539,
+      "cumulative": 26989
+    },
+    {
+      "score": 538,
+      "cumulative": 27252
+    },
+    {
+      "score": 537,
+      "cumulative": 27516
+    },
+    {
+      "score": 536,
+      "cumulative": 27796
+    },
+    {
+      "score": 535,
+      "cumulative": 28056
+    },
+    {
+      "score": 534,
+      "cumulative": 28329
+    },
+    {
+      "score": 533,
+      "cumulative": 28595
+    },
+    {
+      "score": 532,
+      "cumulative": 28886
+    },
+    {
+      "score": 531,
+      "cumulative": 29184
+    },
+    {
+      "score": 530,
+      "cumulative": 29475
+    },
+    {
+      "score": 529,
+      "cumulative": 29737
+    },
+    {
+      "score": 528,
+      "cumulative": 30009
+    },
+    {
+      "score": 527,
+      "cumulative": 30282
+    },
+    {
+      "score": 526,
+      "cumulative": 30546
+    },
+    {
+      "score": 525,
+      "cumulative": 30816
+    },
+    {
+      "score": 524,
+      "cumulative": 31126
+    },
+    {
+      "score": 523,
+      "cumulative": 31409
+    },
+    {
+      "score": 522,
+      "cumulative": 31656
+    },
+    {
+      "score": 521,
+      "cumulative": 31900
+    },
+    {
+      "score": 520,
+      "cumulative": 32178
+    },
+    {
+      "score": 519,
+      "cumulative": 32440
+    },
+    {
+      "score": 518,
+      "cumulative": 32675
+    },
+    {
+      "score": 517,
+      "cumulative": 32972
+    },
+    {
+      "score": 516,
+      "cumulative": 33240
+    },
+    {
+      "score": 515,
+      "cumulative": 33474
+    },
+    {
+      "score": 514,
+      "cumulative": 33743
+    },
+    {
+      "score": 513,
+      "cumulative": 33999
+    },
+    {
+      "score": 512,
+      "cumulative": 34272
+    },
+    {
+      "score": 511,
+      "cumulative": 34559
+    },
+    {
+      "score": 510,
+      "cumulative": 34871
+    },
+    {
+      "score": 509,
+      "cumulative": 35136
+    },
+    {
+      "score": 508,
+      "cumulative": 35404
+    },
+    {
+      "score": 507,
+      "cumulative": 35668
+    },
+    {
+      "score": 506,
+      "cumulative": 35953
+    },
+    {
+      "score": 505,
+      "cumulative": 36194
+    },
+    {
+      "score": 504,
+      "cumulative": 36452
+    },
+    {
+      "score": 503,
+      "cumulative": 36716
+    },
+    {
+      "score": 502,
+      "cumulative": 36988
+    },
+    {
+      "score": 501,
+      "cumulative": 37268
+    },
+    {
+      "score": 500,
+      "cumulative": 37553
+    },
+    {
+      "score": 499,
+      "cumulative": 37822
+    },
+    {
+      "score": 498,
+      "cumulative": 38082
+    },
+    {
+      "score": 497,
+      "cumulative": 38352
+    },
+    {
+      "score": 496,
+      "cumulative": 38621
+    },
+    {
+      "score": 495,
+      "cumulative": 38893
+    },
+    {
+      "score": 494,
+      "cumulative": 39144
+    },
+    {
+      "score": 493,
+      "cumulative": 39384
+    },
+    {
+      "score": 492,
+      "cumulative": 39647
+    },
+    {
+      "score": 491,
+      "cumulative": 39912
+    },
+    {
+      "score": 490,
+      "cumulative": 40167
+    },
+    {
+      "score": 489,
+      "cumulative": 40462
+    },
+    {
+      "score": 488,
+      "cumulative": 40740
+    },
+    {
+      "score": 487,
+      "cumulative": 41007
+    },
+    {
+      "score": 486,
+      "cumulative": 41277
+    },
+    {
+      "score": 485,
+      "cumulative": 41561
+    },
+    {
+      "score": 484,
+      "cumulative": 41799
+    },
+    {
+      "score": 483,
+      "cumulative": 42042
+    },
+    {
+      "score": 482,
+      "cumulative": 42293
+    },
+    {
+      "score": 481,
+      "cumulative": 42535
+    },
+    {
+      "score": 480,
+      "cumulative": 42782
+    },
+    {
+      "score": 479,
+      "cumulative": 43065
+    },
+    {
+      "score": 478,
+      "cumulative": 43320
+    },
+    {
+      "score": 477,
+      "cumulative": 43593
+    },
+    {
+      "score": 476,
+      "cumulative": 43852
+    },
+    {
+      "score": 475,
+      "cumulative": 44121
+    },
+    {
+      "score": 474,
+      "cumulative": 44376
+    },
+    {
+      "score": 473,
+      "cumulative": 44606
+    },
+    {
+      "score": 472,
+      "cumulative": 44842
+    },
+    {
+      "score": 471,
+      "cumulative": 45103
+    },
+    {
+      "score": 470,
+      "cumulative": 45338
+    },
+    {
+      "score": 469,
+      "cumulative": 45573
+    },
+    {
+      "score": 468,
+      "cumulative": 45832
+    },
+    {
+      "score": 467,
+      "cumulative": 46071
+    },
+    {
+      "score": 466,
+      "cumulative": 46297
+    },
+    {
+      "score": 465,
+      "cumulative": 46532
+    },
+    {
+      "score": 464,
+      "cumulative": 46766
+    },
+    {
+      "score": 463,
+      "cumulative": 47009
+    },
+    {
+      "score": 462,
+      "cumulative": 47284
+    },
+    {
+      "score": 461,
+      "cumulative": 47504
+    },
+    {
+      "score": 460,
+      "cumulative": 47754
+    },
+    {
+      "score": 459,
+      "cumulative": 47999
+    },
+    {
+      "score": 458,
+      "cumulative": 48219
+    },
+    {
+      "score": 457,
+      "cumulative": 48429
+    },
+    {
+      "score": 456,
+      "cumulative": 48641
+    },
+    {
+      "score": 455,
+      "cumulative": 48848
+    },
+    {
+      "score": 454,
+      "cumulative": 49117
+    },
+    {
+      "score": 453,
+      "cumulative": 49343
+    },
+    {
+      "score": 452,
+      "cumulative": 49558
+    },
+    {
+      "score": 451,
+      "cumulative": 49773
+    },
+    {
+      "score": 450,
+      "cumulative": 50009
+    },
+    {
+      "score": 449,
+      "cumulative": 50229
+    },
+    {
+      "score": 448,
+      "cumulative": 50448
+    },
+    {
+      "score": 447,
+      "cumulative": 50667
+    },
+    {
+      "score": 446,
+      "cumulative": 50892
+    },
+    {
+      "score": 445,
+      "cumulative": 51101
+    },
+    {
+      "score": 444,
+      "cumulative": 51312
+    },
+    {
+      "score": 443,
+      "cumulative": 51510
+    },
+    {
+      "score": 442,
+      "cumulative": 51703
+    },
+    {
+      "score": 441,
+      "cumulative": 51899
+    },
+    {
+      "score": 440,
+      "cumulative": 52072
+    },
+    {
+      "score": 439,
+      "cumulative": 52288
+    },
+    {
+      "score": 438,
+      "cumulative": 52495
+    },
+    {
+      "score": 437,
+      "cumulative": 52713
+    },
+    {
+      "score": 436,
+      "cumulative": 52895
+    },
+    {
+      "score": 435,
+      "cumulative": 53044
+    },
+    {
+      "score": 434,
+      "cumulative": 53260
+    },
+    {
+      "score": 433,
+      "cumulative": 53462
+    },
+    {
+      "score": 432,
+      "cumulative": 53636
+    },
+    {
+      "score": 431,
+      "cumulative": 53797
+    },
+    {
+      "score": 430,
+      "cumulative": 53994
+    },
+    {
+      "score": 429,
+      "cumulative": 54180
+    },
+    {
+      "score": 428,
+      "cumulative": 54327
+    },
+    {
+      "score": 427,
+      "cumulative": 54509
+    },
+    {
+      "score": 426,
+      "cumulative": 54673
+    },
+    {
+      "score": 425,
+      "cumulative": 54848
+    },
+    {
+      "score": 424,
+      "cumulative": 55028
+    },
+    {
+      "score": 423,
+      "cumulative": 55188
+    },
+    {
+      "score": 422,
+      "cumulative": 55337
+    },
+    {
+      "score": 421,
+      "cumulative": 55491
+    },
+    {
+      "score": 420,
+      "cumulative": 55627
+    },
+    {
+      "score": 419,
+      "cumulative": 55777
+    },
+    {
+      "score": 418,
+      "cumulative": 55940
+    },
+    {
+      "score": 417,
+      "cumulative": 56079
+    },
+    {
+      "score": 416,
+      "cumulative": 56225
+    },
+    {
+      "score": 415,
+      "cumulative": 56382
+    },
+    {
+      "score": 414,
+      "cumulative": 56512
+    },
+    {
+      "score": 413,
+      "cumulative": 56664
+    },
+    {
+      "score": 412,
+      "cumulative": 56786
+    },
+    {
+      "score": 411,
+      "cumulative": 56923
+    },
+    {
+      "score": 410,
+      "cumulative": 57071
+    },
+    {
+      "score": 409,
+      "cumulative": 57199
+    },
+    {
+      "score": 408,
+      "cumulative": 57343
+    },
+    {
+      "score": 407,
+      "cumulative": 57482
+    },
+    {
+      "score": 406,
+      "cumulative": 57612
+    },
+    {
+      "score": 405,
+      "cumulative": 57758
+    },
+    {
+      "score": 404,
+      "cumulative": 57903
+    },
+    {
+      "score": 403,
+      "cumulative": 58030
+    },
+    {
+      "score": 402,
+      "cumulative": 58154
+    },
+    {
+      "score": 401,
+      "cumulative": 58274
+    },
+    {
+      "score": 400,
+      "cumulative": 58405
+    },
+    {
+      "score": 399,
+      "cumulative": 58524
+    },
+    {
+      "score": 398,
+      "cumulative": 58656
+    },
+    {
+      "score": 397,
+      "cumulative": 58774
+    },
+    {
+      "score": 396,
+      "cumulative": 58910
+    },
+    {
+      "score": 395,
+      "cumulative": 59028
+    },
+    {
+      "score": 394,
+      "cumulative": 59125
+    },
+    {
+      "score": 393,
+      "cumulative": 59248
+    },
+    {
+      "score": 392,
+      "cumulative": 59350
+    },
+    {
+      "score": 391,
+      "cumulative": 59442
+    },
+    {
+      "score": 390,
+      "cumulative": 59551
+    },
+    {
+      "score": 389,
+      "cumulative": 59644
+    },
+    {
+      "score": 388,
+      "cumulative": 59755
+    },
+    {
+      "score": 387,
+      "cumulative": 59846
+    },
+    {
+      "score": 386,
+      "cumulative": 59938
+    },
+    {
+      "score": 385,
+      "cumulative": 60042
+    },
+    {
+      "score": 384,
+      "cumulative": 60144
+    },
+    {
+      "score": 383,
+      "cumulative": 60243
+    },
+    {
+      "score": 382,
+      "cumulative": 60323
+    },
+    {
+      "score": 381,
+      "cumulative": 60403
+    },
+    {
+      "score": 380,
+      "cumulative": 60485
+    }
+  ]
+}
